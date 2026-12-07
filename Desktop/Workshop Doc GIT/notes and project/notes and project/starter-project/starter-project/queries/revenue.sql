@@ -6,3 +6,4 @@ FROM sales
 WHERE order_date >= '2024-01-01'
 GROUP BY 1
 ORDER BY 1;
+erwfergmaerokfnwkj

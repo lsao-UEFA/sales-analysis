@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sales analysis (course starter project)</title>
+<style>
+:root{--navy:#001B59;--sky:#AADFFC;--ice:#F1F5F6;--grey:#5B6578;--amber:#F5A524}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,sans-serif;color:var(--navy);background:var(--ice);line-height:1.6}
+header{background:var(--navy);color:#fff;padding:28px 0 22px;border-bottom:6px solid var(--sky)}
+header .wrap{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+header .course{color:var(--sky);font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+header nav a{color:#fff;opacity:.8;text-decoration:none;margin-left:16px;font-size:14px}
+header nav a:hover,header nav a.on{opacity:1;border-bottom:2px solid var(--amber)}
+.wrap{max-width:900px;margin:0 auto;padding:0 24px}
+main{background:#fff;margin:28px auto 48px;padding:36px 44px;border-radius:14px;box-shadow:0 2px 12px rgba(0,27,89,.08)}
+h1{font-size:32px;margin:0 0 12px}
+h2{font-size:23px;margin:36px 0 10px;padding-top:14px;border-top:1px solid var(--ice)}
+h2::before{content:"";display:inline-block;width:22px;height:4px;background:var(--amber);vertical-align:middle;margin-right:10px;border-radius:2px}
+h3{font-size:18px;margin:24px 0 6px}
+a{color:#1F5FBF}
+code{font-family:Consolas,"SFMono-Regular",Menlo,monospace;font-size:.92em;background:var(--ice);padding:1px 6px;border-radius:4px}
+pre{position:relative;background:var(--ice);border-left:4px solid var(--sky);border-radius:8px;padding:14px 18px;overflow:auto}
+pre code{background:none;padding:0;font-size:14px;line-height:1.5}
+pre button{position:absolute;top:8px;right:8px;border:0;background:var(--navy);color:#fff;font-size:12px;padding:4px 10px;border-radius:6px;cursor:pointer;opacity:0;transition:opacity .15s}
+pre:hover button,pre button:focus{opacity:1}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:15px}
+th{background:var(--navy);color:#fff;text-align:left;padding:8px 12px}
+td{padding:8px 12px;border-bottom:1px solid var(--ice)}
+tr:nth-child(even) td{background:#FAFBFC}
+hr{border:0;height:0;margin:8px 0}
+blockquote{margin:12px 0;padding:10px 16px;background:#FFF7E6;border-left:4px solid var(--amber);border-radius:6px}
+strong{color:var(--navy)}
+.highlight .c,.highlight .c1,.highlight .cm{color:var(--grey);font-style:italic}
+.highlight .s,.highlight .s1,.highlight .s2,.highlight .sb{color:#1E7F52}
+.highlight .k,.highlight .kn,.highlight .nb,.highlight .nt{color:#1F5FBF;font-weight:600}
+.highlight .m,.highlight .mi{color:#B4580A}
+footer{text-align:center;color:var(--grey);font-size:13px;padding-bottom:32px}
+@media (max-width:600px){main{padding:22px 18px;margin:16px 8px 32px}h1{font-size:26px}
+ table{display:block;overflow-x:auto}header nav a{margin:0 12px 0 0}}
+pre{max-width:100%}
+@media print{header nav,pre button{display:none}body{background:#fff}main{box-shadow:none;margin:0;padding:0}
+ header{background:#fff;color:var(--navy);border-bottom:3px solid var(--navy)}header .course{color:var(--grey)}
+ pre,table{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><span class="course">Git, GitHub &amp; Docker for Data Analysts</span><nav><a href="../lab-guide.html">Lab guide</a><a href="../cheat-sheet.html">Cheat sheet</a><a href="../facilitator-notes.html">Facilitator notes</a></nav></div></header>
+<main class="wrap">
+<h1>Sales analysis (course starter project)</h1>
+<p>See lab-guide.md. Run: <code>python analysis.py</code> or build with Docker.</p>
+</main>
+<footer>Course material · generated from README.md</footer>
+<script>
+document.querySelectorAll('pre').forEach(function(p){
+  var b=document.createElement('button');b.type='button';b.textContent='Copy';
+  b.onclick=function(){navigator.clipboard.writeText(p.querySelector('code').innerText).then(function(){
+    b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)})};
+  p.appendChild(b)});
+</script>
+</body>
+</html>
